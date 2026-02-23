@@ -1,0 +1,11 @@
+{
+  "domain": "mm860",
+  "name": "Mantel Mount MM860",
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://github.com/raptor/hass_mm860",
+  "homeassistant": "2024.1.0",
+  "iot_class": "local_polling",
+  "requirements": [],
+  "version": "1.0.0"
+}
